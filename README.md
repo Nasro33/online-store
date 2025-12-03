@@ -78,9 +78,6 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 ## License
 This project is licensed under the MIT License.
 
-## Author
-- [Your Name]
-
 ---
 Feel free to customize this README for your specific needs.# online-store
 # online-store
