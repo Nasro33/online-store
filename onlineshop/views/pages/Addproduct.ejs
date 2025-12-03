@@ -1,0 +1,14 @@
+<%- include("./../partials/header.ejs")%>
+    <h1>Lägg till produkt</h1>
+    <form method="post">
+        <label>choose a category it could be anything</label>
+        <input type="text" name="pCategory">
+        <label>Namn:</label>
+        <input type="text" name="pNamn">
+        <label>Pris</label>
+        <input type="number" name="pPris">
+        <label>Hylla: Select a letter between A and Z</label>
+        <input type="text" name="lHylla">
+        <input type="submit" value="lägg till">
+    </form>
+<%- include("./../partials/footer.ejs")%>

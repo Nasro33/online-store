@@ -1,0 +1,13 @@
+<%- include("./../partials/header.ejs")%>
+    <h1>Följande kategorier finns i butiken:</h1>
+<table>
+    <th>Product categories</th>
+    <% for (const row of showCategory) { %>
+        <tr>
+            <td><%= row.category %></td>
+        </tr>
+    <% } %>
+</table>
+
+<%- include("./../partials/footer.ejs")%>
+

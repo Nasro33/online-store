@@ -1,0 +1,18 @@
+<%- include("./../partials/header.ejs")%>
+    <h1>Uppdaterar en vara</h1>
+    <form method="post" action ="/update">
+        <% for (const row of one) { %>
+        <label>Produktkod:</label>
+        <input type="text" name="pProduktkod" value="<%= row.produktkod %>" readonly>
+        <label>Category</label>
+        <input type="text" name="pCategory" value="<%- row.category %>">
+        <label>beskrivning</label>
+        <input type="text" name="pBeskrivning" value="<%= row.beskrivning %>">
+        <label>Pris</label>
+        <input type="number" name="pPris" value="<%- row.pris %>">
+        <label>Amount</label>
+        <input type="number" name="pAntal" value="<%- row.antal %>">
+        <input type="submit" value="uppdatera">
+        <% } %>
+    </form>
+<%- include("./../partials/footer.ejs")%>

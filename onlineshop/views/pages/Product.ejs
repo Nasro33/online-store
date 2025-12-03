@@ -1,0 +1,26 @@
+<%- include("./../partials/header.ejs")%>
+<h1> Produkter som finns i lagret:</h1>
+<table>
+    <th>Id</th>
+    <th>Category</th>
+    <th>Name</th>
+    <th>Price</th>
+    <th>Amount</th>
+    <th>Action</th>
+
+    <% for (const row of showProducts) { %>
+        <tr>
+            <td><%= row.produktkod %></td>
+            <td><%= row.category %></td>
+            <td><%= row.beskrivning %></td>
+            <td><%= row.price %></td>
+            <td><%= row.antal %></td>
+            <td>
+                <a href="/update/<%= row.produktkod %>"> Update</a>|
+                <a href="/delete/<%= row.produktkod %>"> Delete</a>|
+            </td>
+        </tr>
+    <% } %>
+</table>
+<%- include("./../partials/footer.ejs")%>
+
